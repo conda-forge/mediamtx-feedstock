@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.22.0"
+  version: "1.22.1"
 
 package:
   name: mediamtx
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://github.com/bluenviron/mediamtx/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: a8d50a4ef5bfec9f4e42378fa8c68a457435af0ba1db751d49937fce67ce4a14
+    sha256: c153694cf5c5474cb4db741e7cd57e4d2d0f297d5381b5e2eeff45b4516eef9d
     target_directory: src
   - path: service.yaml
     target_directory: service-config
